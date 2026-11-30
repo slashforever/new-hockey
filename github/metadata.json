@@ -1,6 +1,0 @@
-{
-  "name": "My Hockey Stats",
-  "description": "An application for hockey players to track their game statistics, view summaries, and see their games on a calendar.",
-  "requestFramePermissions": [],
-  "majorCapabilities": []
-}
